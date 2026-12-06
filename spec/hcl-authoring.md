@@ -155,10 +155,10 @@ documentation and stable diffs.
 
 ## Open Questions
 
-- **Module identity.** Direction settled for SpecScore-managed trees: identity is a
+- **Module identity.** Direction settled for SpecsCore-managed trees: identity is a
   packaging concern outside the grammar — the module short name derives from
   directory placement, and the compiled JSON `module.id` from repository identity
-  plus path (SpecScore decision 0006; ModelSpec itself is unchanged and depends on
+  plus path (SpecsCore decision 0006; ModelSpec itself is unchanged and depends on
   nothing). Remaining open only for standalone HCL distribution outside any managed
   tree: does a bare `.hcl` file ever need self-carried identity, or does compiled
   JSON (`module.id`) always cover that case? Revisit only on demonstrated need.
@@ -169,6 +169,6 @@ documentation and stable diffs.
   model being checked, does not release `entities`: a document that a pin names
   still carries it as a top-level key of the `1.0-draft` vocabulary, and the
   consumer's reference syntax still reads it as the earlier spelling of the kind
-  segment `records`. SpecScore decision 0014, which succeeds SpecScore decision 0011
+  segment `records`. SpecsCore decision 0014, which succeeds SpecsCore decision 0011
   in part and defines that syntax, leaves the final list open as well: all six names
   stay reserved until a decision releases one.

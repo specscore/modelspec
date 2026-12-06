@@ -406,7 +406,7 @@ was observed that day, not every checker.
 
 | Checker | What it did on 10 October 2026 |
 |---|---|
-| SpecScore CLI 0.55.0, `specscore graph lint` | It read a file in a deprecated spelling as the current spelling. With `--severity info` it printed an advisory notice for the file (`graph-model-deprecated-spelling`, severity `info`), which is not counted as a violation; without that flag it printed nothing about the spelling. The run ended with exit status 0 either way. |
+| SpecsCore CLI 0.55.0, `specscore graph lint` | It read a file in a deprecated spelling as the current spelling. With `--severity info` it printed an advisory notice for the file (`graph-model-deprecated-spelling`, severity `info`), which is not counted as a violation; without that flag it printed nothing about the spelling. The run ended with exit status 0 either way. |
 | The public ModelSpec registry's check, `npm run check` and `npm run lint:hcl` at commit `21ebfe9` of `modelspec-org/registry` | It printed one `notice:` line for each registry record whose files were in a deprecated spelling, and ended with exit status 0. It did not run the reference CLI, and nothing in it told a record that was being added or moved from one that stood. |
 | OpenVaultDB's publisher check, `ovdb publisher check` 0.43.0 | It accepted a publisher's model in a deprecated spelling and reported nothing about the spelling. The run ended with exit status 0. |
 
@@ -563,4 +563,4 @@ reference, validation should report a deprecated spelling without refusing the
 document. See [Deprecated Spellings](#deprecated-spellings), which also names the
 checkers known not to report the error.
 
-SpecScore may run those checks, but ModelSpec defines what the checks mean.
+SpecsCore may run those checks, but ModelSpec defines what the checks mean.
