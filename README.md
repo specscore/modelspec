@@ -16,9 +16,9 @@ Repository: <https://github.com/specscore/modelspec> — the canonical home.
 
 Production builds show registry search on `/registry/` using the reviewed VM pilot at `https://search.openvaultdb.com/v1/registry-search`. This public-site pilot does not change the Cloud gateway prerequisite for the DataTug launch. A production override requires both `REGISTRY_SEARCH_MODE=vm-pilot` and that exact `REGISTRY_SEARCH_ENDPOINT`; fixture builds retain their local endpoint.
 
-Although this repository is maintained under the SpecScore GitHub organization,
+Although this repository is maintained under the SpecsCore GitHub organization,
 ModelSpec is an independent specification. Any project can adopt it without adopting
-SpecScore, [OpenVaultDB](https://openvaultdb.com/), GraphSpec, or any specific backend.
+SpecsCore, [OpenVaultDB](https://openvaultdb.com/), GraphSpec, or any specific backend.
 
 ## What ModelSpec Defines
 
@@ -53,12 +53,12 @@ model that is being written or registered that spelling is an error: from versio
 spelling and stays readable, and a model that refers to one is not made invalid by
 it: `modelspec lint` keeps a warning for a module that is only referred to.
 
-These readers read both spellings: SpecScore CLI 0.55.0, MeaningGraph CLI 0.3.0,
+These readers read both spellings: SpecsCore CLI 0.55.0, MeaningGraph CLI 0.3.0,
 OpenVaultDB's publisher CLI 0.43.0, CodeGrapher 0.16.0, the public ModelSpec
 registry's check and the registry sites (modelspec.org, meaninggraph.io and the OVDB
 Directory site). Three of them were observed on 10
 October 2026 not to report the earlier spelling as an error in a model they check:
-SpecScore's `graph lint` 0.55.0 gave an advisory notice, the public registry's
+SpecsCore's `graph lint` 0.55.0 gave an advisory notice, the public registry's
 check, at commit `21ebfe9`, printed a notice, and OpenVaultDB's publisher check
 0.43.0 reported nothing about it, each with exit status 0. The rule is required of
 the reference CLI, and every other checker follows it by its own decision. On 9
@@ -229,19 +229,19 @@ the target ModelSpec, then use them for:
 - DALGO metadata
 - backend generators
 
-[OpenVaultDB](https://openvaultdb.com/) remains independent from SpecScore. It depends on ModelSpec semantics, not
-on SpecScore ownership or tooling.
+[OpenVaultDB](https://openvaultdb.com/) remains independent from SpecsCore. It depends on ModelSpec semantics, not
+on SpecsCore ownership or tooling.
 
 ## Used in DataTug development
 
 [DataTug](https://datatug.app) is developing structural definitions for its data and model contracts with ModelSpec; that integration work is ongoing. [See the tools behind DataTug](https://datatug.app/en/under-the-hood/tools-we-built/#contracts).
 
-## SpecScore
+## SpecsCore
 
-SpecScore validates ModelSpec but does not own ModelSpec semantics.
+SpecsCore validates ModelSpec but does not own ModelSpec semantics.
 
-SpecScore support should include linting, structural validation, and semantic checks
-for ModelSpec documents. Future CLI support should reuse existing SpecScore command
+SpecsCore support should include linting, structural validation, and semantic checks
+for ModelSpec documents. Future CLI support should reuse existing SpecsCore command
 patterns, for example:
 
 ```text
@@ -272,7 +272,7 @@ never references GraphSpec. See
       PostgreSQL
       InGitDB
 
-SpecScore
+SpecsCore
      |
  validates ModelSpec
 ```
@@ -282,7 +282,7 @@ GraphSpec consumes ModelSpec for structure; ModelSpec does not depend on GraphSp
 ## Repository Structure
 
 - [spec/](spec/README.md): the ModelSpec language specification.
-- [docs/](docs/README.md): architecture, [OpenVaultDB](https://openvaultdb.com/) integration, SpecScore integration, and catalog notes.
+- [docs/](docs/README.md): architecture, [OpenVaultDB](https://openvaultdb.com/) integration, SpecsCore integration, and catalog notes.
 - [examples/](examples/README.md): example ModelSpec modules.
 - [schema/](schema/README.md): the JSON Schemas of the JSON form, distributed for current DataModels under `https://meaninggraph.io/schema/`.
 - `public/`, `src/`, `scripts/`, `tools/`, `fixtures/`, `test/`, `e2e/`: the [modelspec.org](#website-modelspecorg) site and its build.

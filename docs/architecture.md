@@ -15,7 +15,7 @@ ModelSpec is the independent specification for application data models.
       PostgreSQL
       InGitDB
 
-SpecScore
+SpecsCore
      |
  validates ModelSpec
 ```
@@ -32,14 +32,14 @@ instead of defining structure. ModelSpec does not depend on GraphSpec. See
 | Backend storage decision | Consuming backend or vault |
 | Generated target artifacts | Generators |
 | Schema validation at runtime | Consumer such as OpenVaultDB |
-| Linting and semantic checks | Validation tooling such as SpecScore |
+| Linting and semantic checks | Validation tooling such as SpecsCore |
 | Permissions and grants | Application or vault security model |
 
 ## Independence
 
 ModelSpec is not part of OpenVaultDB. OpenVaultDB is one consumer.
 
-ModelSpec is not part of SpecScore. SpecScore is one validator.
+ModelSpec is not part of SpecsCore. SpecsCore is one validator.
 
 ModelSpec is not part of GraphSpec. GraphSpec solves a different domain-modelling
 problem and is one more consumer: it references ModelSpec models for structure while

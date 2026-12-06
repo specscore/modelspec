@@ -95,10 +95,10 @@ all records in one file: records.yaml
 This preserves portability: a user can move a vault between SQLite, PostgreSQL,
 Firestore, InGitDB, or another backend without changing the application model.
 
-## Independence From SpecScore
+## Independence From SpecsCore
 
-OpenVaultDB depends on ModelSpec, not SpecScore.
+OpenVaultDB depends on ModelSpec, not SpecsCore.
 
-SpecScore can validate ModelSpec documents during development or CI. OpenVaultDB
-should not require SpecScore at runtime unless an implementation explicitly chooses to
-embed SpecScore validation tooling.
+SpecsCore can validate ModelSpec documents during development or CI. OpenVaultDB
+should not require SpecsCore at runtime unless an implementation explicitly chooses to
+embed SpecsCore validation tooling.
