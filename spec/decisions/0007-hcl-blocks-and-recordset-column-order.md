@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/decision-specification
+format: https://specscore.org/decision-specification
 status: Approved
 ---
 
@@ -76,4 +76,4 @@ Recordset column validation must allow duplicate names while preserving order.
 None at this time.
 
 ---
-*This document follows the https://specscore.md/decision-specification*
+*This document follows the https://specscore.org/decision-specification*

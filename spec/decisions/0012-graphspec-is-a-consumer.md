@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/decision-specification
+format: https://specscore.org/decision-specification
 status: Approved
 ---
 
@@ -63,7 +63,7 @@ excludes them, and that boundary is one of ModelSpec's strengths.
 
 ## Consequences at Decision Time
 
-- README, `docs/architecture.md`, `docs/specscore.md`, and `spec/README.md` replace
+- README, `docs/architecture.md`, `docs/specscore.org`, and `spec/README.md` replace
   the "intentionally outside" framing with the consumer framing.
 - GraphSpec tooling that resolves `model:` references will consume ModelSpec's
   serialized AST (JSON) or HCL sources; ModelSpec needs no change for this beyond
@@ -79,4 +79,4 @@ None observed yet.
 None at this time.
 
 ---
-*This document follows the https://specscore.md/decision-specification*
+*This document follows the https://specscore.org/decision-specification*
